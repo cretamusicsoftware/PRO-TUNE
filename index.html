@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PRO-TUNE | High-Precision Pitch Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="tuner-container">
+      <header>
+        <div class="brand">PRO<span>TUNE</span></div>
+        <div class="status" id="status">MIC OFF</div>
+      </header>
+
+      <div class="display-main">
+        <div id="note-letter">-</div>
+        <div id="frequency-display">000.00 Hz</div>
+      </div>
+
+      <div class="meter-container">
+        <div class="meter-labels">
+          <span>-50</span><span>0</span><span>+50</span>
+        </div>
+        <div class="meter-bg">
+          <div id="needle"></div>
+          <div class="center-target"></div>
+        </div>
+      </div>
+
+      <canvas id="waveform-mini"></canvas>
+
+      <button id="mic-toggle">START ANALYZER</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
